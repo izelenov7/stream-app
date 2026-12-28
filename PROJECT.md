@@ -81,7 +81,7 @@ npm.cmd run format       # Prettier --write
 
 ## Требуется от пользователя
 
-- В настройках репозитория: Settings → Pages → Build and deployment → Source = GitHub Actions.
+- В настройках репозитория: Settings → Pages → Build and deployment → Source = GitHub Actions. — выполнено 2026-12-28.
 - К шагу 3: Client ID приложения с `dev.twitch.tv`. OAuth redirect URI: `https://izelenov7.github.io/stream-app/` и `http://localhost:5173/stream-app/`. Client secret не нужен и в репозиторий не попадает.
 
 ## План этапов
