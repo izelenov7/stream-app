@@ -88,7 +88,7 @@ npm.cmd run format       # Prettier --write
 ## План этапов
 
 1. Анализ задачи, подбор стека, согласование развилок. — выполнен 2026-12-28.
-2. Каркас: Vite + React + TS, Tailwind, ESLint, Prettier, Vitest, `.gitattributes`, CI/деплой, два режима-заглушки, PROJECT.md, README. — выполнен 2026-12-28.
+2. Каркас: Vite + React + TS, Tailwind, ESLint, Prettier, Vitest, `.gitattributes`, CI/деплой, два режима-заглушки, PROJECT.md, README. — выполнен 2026-12-28, публикация проверена: `https://izelenov7.github.io/stream-app/`, JS, CSS и `media/media.json` отвечают 200.
 3. Спайк Twitch: PKCE-авторизация, Helix (users, custom rewards), EventSub WS с reconnect и переподпиской, тестовый режим без стрима.
 4. Панель: библиотека медиа по манифесту, маппинг наград, очередь, громкость, кулдауны, «Тест».
 5. Оверлей: прозрачный плеер, генератор ссылки для OBS, синхронизация конфига через URL-хэш.
